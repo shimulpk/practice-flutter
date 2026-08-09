@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 
 class Login extends StatelessWidget{
+
+  final TextEditingController email= TextEditingController();
+  final TextEditingController password= TextEditingController();
   @override
   Widget build(BuildContext context) {
 
@@ -8,7 +11,7 @@ class Login extends StatelessWidget{
     return Scaffold(
 
       body: Padding(
-          padding: EdgeInsets.all(16.00)
+          padding: EdgeInsets.all(16.00),
 
               child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
